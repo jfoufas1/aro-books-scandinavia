@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Natural Heroism by Naljorpa Druk-tsal Dorje. Explore the forthcoming book from Aro Books Scandinavia and read an excerpt.">
+<meta name="author" content="Naljorpa Druk-tsal Dorje">
+<title>Natural Heroism · Aro Books Scandinavia</title>
+<link rel="icon" href="assets/emblem.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><img src="assets/emblem.png" width="42" height="42" alt=""><span>Aro Books Scandinavia</span></header>
+<main>
+<section class="feature" aria-labelledby="book">
+<div class="intro"><small>Forthcoming · 2027</small>
+<h1 id="book">Natural Heroism</h1>
+<p class="subtitle">An introduction to the gTérma Thangtong Thugthig</p>
+<p class="author">Naljorpa Druk-tsal Dorje</p>
+<a class="excerpt-link" href="#opening">Read an excerpt <span aria-hidden="true">↓</span></a></div>
+<figure>
+  <a id="zoom" href="assets/natural-heroism.webp" aria-label="Enlarge front cover">
+    <img id="cover" src="assets/natural-heroism.webp" width="1166" height="1654"
+         alt="Front cover of Natural Heroism showing Ling Gésar on horseback">
+  </a>
+  <div class="cover-controls">
+    <button id="turn" type="button" hidden>Show back cover</button>
+    <noscript><a href="assets/natural-heroism-back.webp">Show back cover</a></noscript>
+    <a id="enlarge" href="assets/natural-heroism.webp">Enlarge</a>
+  </div>
+  <script>
+    const cover = document.getElementById('cover');
+    const turn = document.getElementById('turn');
+    const front = { src: cover.getAttribute('src'), alt: cover.alt };
+    const back = {
+      src: 'assets/natural-heroism-back.webp',
+      alt: 'Back cover of Natural Heroism with a group portrait and book description'
+    };
+    let showingBack = false;
+    turn.hidden = false;
+    turn.addEventListener('click', () => {
+      showingBack = !showingBack;
+      const side = showingBack ? back : front;
+      cover.src = side.src;
+      cover.alt = side.alt;
+      document.getElementById('enlarge').href = side.src;
+      const zoom = document.getElementById('zoom');
+      zoom.href = side.src;
+      zoom.setAttribute('aria-label', showingBack ? 'Enlarge back cover' : 'Enlarge front cover');
+      turn.textContent = showingBack ? 'Show front cover' : 'Show back cover';
+    });
+  </script>
+</figure>
+</section>
+<section class="reading" id="opening" aria-labelledby="chapter"><small>From Natural Heroism</small>
+<h2 id="chapter">Opening</h2>
+<p>The world abounds with vitality — each aspect, feature, facet, and fractal, conversing in an endless symphony. Beings are self-woven with this tapestry and co-communicate with and without conscious intention. Energy arises beginninglessly from emptiness as unimpeded light display — the essence of the elements. Light-display is not foreign to what beings understand themselves to be — because everything is self-crafted from the same elemental fabric.</p>
+<figure class="illustration">
+  <img src="assets/kettlebell.png" width="792" height="1194" loading="lazy"
+       alt="Figure 25: The kettlebell. A kettlebell bearing a Tibetan character, with trees and clouds behind it.">
+  <figcaption>Illustration by David Herrera</figcaption>
+</figure>
+</section>
+</main>
+<footer><span>Aro Books Scandinavia</span><nav aria-label="Related publishers"><a href="https://drala-dzong.org/books">Drala Dzong</a><a href="https://aro-books-worldwide.org/en/">Aro Books Worldwide</a></nav></footer>
+</body>
+</html>
